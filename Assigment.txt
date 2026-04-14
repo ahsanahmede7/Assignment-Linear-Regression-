@@ -1,0 +1,23 @@
+Assignment Announcement @all
+
+Assalam o Alaikum everyone,
+
+Aap ka new assignment portal par upload ho chuka hai 
+Main dataset bhi group mein share kar deta hoon.
+
+Assignment Task:
+Aap ne diye gaye dataset par Linear Regression model train karna hai aur uski predictions generate karni hain.
+
+ Submission Instructions:
+* Apna sara kaam Jupyter Notebook (.ipynb) mein karein
+* Notebook ko GitHub ya Google Drive par upload karein
+* Uska link portal par submit kar dein
+
+ Important:
+* Code clean aur readable ho
+* Proper comments zaroor add karein
+* Har step clearly explain ho
+
+Due Date: Apr 16, 2026
+
+Agar kisi ko koi issue ho toh feel free to ask
